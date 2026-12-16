@@ -3,6 +3,6 @@ using namespace std;
 
 int main()
 {
-    cout << "Hello GitHub!";
+    cout << "Hello from new feature!";
     return 0;
 }
